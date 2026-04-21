@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WebAppMinimalAPI00/WebAppMinimalAPI00.csproj" />
+  <Project Path="WebMinimalAPI01/WebMinimalAPI01.csproj" />
+</Solution>
